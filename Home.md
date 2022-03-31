@@ -1,7 +1,5 @@
 <div align=center><img src="https://github.com/culionbear/qtool/raw/main/image/qlite.png"/></div>
 
-# QTOOL
+QTool is a dependency packages for QLite Databse.
 
-Dependency packages for QLite Databse.
-
-You can use QTOOL to create your unique plugin and load in your qlite!
+You can use QTool to create your unique plugin and load in your qlite!
